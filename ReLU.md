@@ -12,3 +12,4 @@ The ReLU function is useful because it introduces non-linearity into the neural 
 In summary, the ReLU function can be expressed using the following formula:
 `f(x) = max(0, x)`  
 
+where x is the input value. If x is greater than or equal to 0, the output is x. If x is less than 0, the output is 0.
