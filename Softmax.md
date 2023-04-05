@@ -12,5 +12,7 @@ To obtain the probability distribution over the classes, we apply the softmax fu
 $$\text{softmax}(x) = \left[\frac{e^{2.0}}{e^{2.0} + e^{1.0} + e^{0.5}}, \frac{e^{1.0}}{e^{2.0} + e^{1.0} + e^{0.5}}, \frac{e^{0.5}}{e^{2.0} + e^{1.0} + e^{0.5}}\right] = [0.576, 0.242, 0.182]$$
 
 
+The resulting probabilities indicate that the input is most likely to belong to the first class (cat), followed by the second class (dog) and the third class (bird).
 
+In summary, the softmax function transforms the output of the neural network into a probability distribution over the possible classes, which is useful for multi-class classification tasks.
 
