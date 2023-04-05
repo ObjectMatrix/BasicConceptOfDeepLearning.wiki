@@ -1,5 +1,3 @@
-# Sigmoid
-
 The sigmoid function is a type of activation function that maps any input value to a value between 0 and 1. It is often used in binary classification problems to produce an output probability between 0 and 1. The sigmoid function is defined as follows:
 Here `x` is the input value
 $$\sigma(x) = \frac{1}{1 + e^{-x}}$$
